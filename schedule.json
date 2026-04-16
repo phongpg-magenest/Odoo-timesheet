@@ -1,0 +1,8 @@
+{
+  "_comment": "Auto timesheet schedule - mỗi ngày trong tuần",
+  "mon": {"project_id": 1569, "task_id": 183854, "description": "Fix test case"},
+  "tue": {"project_id": 1569, "task_id": 183854, "description": "Fix test case"},
+  "wed": {"project_id": 1569, "task_id": 183854, "description": "Fix test case"},
+  "thu": {"project_id": 1569, "task_id": 183854, "description": "Fix test case"},
+  "fri": {"project_id": 1569, "task_id": 183854, "description": "Fix test case"}
+}

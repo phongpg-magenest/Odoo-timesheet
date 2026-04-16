@@ -1,0 +1,6 @@
+.env
+.env.*
+!.env.example
+cron.log
+__pycache__/
+*.pyc
